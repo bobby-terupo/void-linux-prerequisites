@@ -1,2 +1,2 @@
 # void-linux-prerequisites
-As is the name, packages required for void linux in vmware workstation pro
+Packages required for Void Linux in VMware Workstation Pro
