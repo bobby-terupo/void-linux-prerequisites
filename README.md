@@ -1,6 +1,6 @@
 # Suckless Dynamic Window Manager Setup Guide
 
-Minimal dwm + st + dmenu setup for Void Linux.
+Minimal dwm + st + dmenu setup for Void Linux in VMWare.
 
 ## Prerequisites
 
