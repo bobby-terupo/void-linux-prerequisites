@@ -17,7 +17,7 @@ sudo xbps-install -Suy
 ## 2. Install dependencies
 
 ```bash
-sudo xbps-install -y wget git libX11-devel libXinerama-devel \
+sudo xbps-install -y wget git make gcc libX11-devel libXinerama-devel \
     freetype-devel libXft-devel libXrandr-devel pkg-config \
     xorg-minimal xinit
 ```
