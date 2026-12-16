@@ -59,7 +59,7 @@ cd ~/.src/suckless
 ```bash
 wget https://dl.suckless.org/dwm/dwm-6.8.tar.gz
 wget https://dl.suckless.org/st/st-0.9.3.tar.gz
-wget https://dl.suckless.org/dmenu/dmenu-5.4.tar.gz
+wget https://dl.suckless.org/tools/dmenu-5.4.tar.gz
 
 tar -xzf dwm-6.8.tar.gz
 tar -xzf st-0.9.3.tar.gz
